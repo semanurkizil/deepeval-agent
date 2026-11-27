@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.deepeval*
+.pytest_cache/
+.venv.broken/
+.DS_Store
+.idea/
+.claude/settings.local.json

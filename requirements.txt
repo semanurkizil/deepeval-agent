@@ -1,0 +1,17 @@
+deepeval==4.0.4
+sentry-sdk<3   # deepeval 4.0.4 crashes on import with sentry-sdk 3.x
+langchain
+langchain-core
+langchain-ollama
+langchain-mcp-adapters
+langgraph
+mcp
+ollama
+openai
+nest_asyncio
+numpy          # InMemoryVectorStore cosine similarity (rag_agent.py)
+chromadb       # deepeval Synthesizer (generate_goldens_from_docs) ...
+langchain-community       # ... also needs these three
+langchain-text-splitters
+tiktoken
+python-dotenv
